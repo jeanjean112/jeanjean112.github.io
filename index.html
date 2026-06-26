@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="劉濰榛的個人電子名片，台北醫學大學醫學系一年級生。">
+  <title>劉濰榛 | Taipei Medical University</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" data-animate>
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">WJ</span>
+      <span data-i18n="brandName">劉濰榛</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#milestones" data-i18n="navMilestones">事蹟</a>
+      <a href="#projects" data-i18n="navProjects">探索</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-animate data-i18n="heroEyebrow">台北醫學大學醫學系一年級 / 生命科學 / 醫療人文</p>
+        <h1 data-animate>
+          <span data-i18n="heroName">劉濰榛</span>
+          <span class="shine" data-i18n="heroTitle">把好奇心放進每一次問診之前。</span>
+        </h1>
+        <p class="hero-text" data-animate data-i18n="heroIntro">我是一位虛構的北醫醫學系一年級生，正在學習用科學理解身體，也用同理心靠近人。喜歡解剖學、咖啡、羽球，還有把筆記整理成漂亮的知識地圖。</p>
+        <div class="hero-actions" data-animate>
+          <a class="primary-link" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="ghost-link" href="#projects" data-i18n="heroWork">看探索</a>
+        </div>
+      </div>
+
+      <div class="hero-device" data-animate>
+        <div class="device-screen">
+          <div class="portrait-card">
+            <div class="portrait">
+              <svg viewBox="0 0 300 300" role="img" aria-labelledby="portraitTitle">
+                <title id="portraitTitle">劉濰榛的抽象人物肖像</title>
+                <defs>
+                  <linearGradient id="skin" x1="0" x2="1">
+                    <stop offset="0" stop-color="#ffd7bd"/>
+                    <stop offset="1" stop-color="#e8a884"/>
+                  </linearGradient>
+                  <linearGradient id="jacket" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#f7fbff"/>
+                    <stop offset="0.55" stop-color="#b9c8d8"/>
+                    <stop offset="1" stop-color="#405166"/>
+                  </linearGradient>
+                </defs>
+                <rect width="300" height="300" rx="38" fill="#0a0b0f"/>
+                <path d="M29 230 C78 176 122 170 162 199 C201 227 247 210 278 164 L278 300 L29 300 Z" fill="#17324a"/>
+                <path d="M59 74 C101 18 197 21 239 76 C259 104 250 157 218 178 C180 203 105 197 77 160 C54 129 45 94 59 74 Z" fill="#17191f"/>
+                <path d="M77 265 C90 213 118 190 151 190 C190 190 218 215 230 265 Z" fill="url(#jacket)"/>
+                <path d="M123 169 C132 189 170 190 181 169 L181 207 C167 222 137 222 123 207 Z" fill="url(#skin)"/>
+                <path d="M92 100 C99 62 125 44 159 44 C197 44 220 70 222 108 C224 158 195 184 158 184 C121 184 91 151 92 100 Z" fill="url(#skin)"/>
+                <path d="M83 118 C98 93 124 85 157 83 C183 82 205 74 222 62 C221 33 117 17 78 80 C65 102 68 132 78 154 C79 141 80 129 83 118 Z" fill="#111317"/>
+                <path d="M123 124 C130 119 138 119 146 124" stroke="#272b33" stroke-width="5" stroke-linecap="round"/>
+                <path d="M174 124 C181 119 190 119 198 124" stroke="#272b33" stroke-width="5" stroke-linecap="round"/>
+                <path d="M143 157 C154 164 171 164 183 156" stroke="#b96b58" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <path d="M93 235 C124 218 183 218 215 235" stroke="#6ee7f9" stroke-width="8" stroke-linecap="round" fill="none"/>
+                <circle cx="54" cy="52" r="5" fill="#6ee7f9"/>
+                <circle cx="248" cy="214" r="6" fill="#f6c85f"/>
+                <path d="M31 242 L270 48" stroke="#ffffff" stroke-opacity=".12"/>
+              </svg>
+            </div>
+            <div class="live-panel">
+              <span data-i18n="liveStatus">目前狀態</span>
+              <strong data-i18n="liveStatusText">正在預習組織學與整理共筆</strong>
+              <div class="equalizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="device-base" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="個人亮點">
+      <div class="ticker-track">
+        <span data-i18n="ticker1">醫學新鮮人</span>
+        <span>TMU</span>
+        <span data-i18n="ticker2">解剖學筆記</span>
+        <span data-i18n="ticker3">志工服務</span>
+        <span data-i18n="ticker4">羽球社</span>
+        <span data-i18n="ticker5">醫療人文</span>
+        <span data-i18n="ticker1">醫學新鮮人</span>
+        <span>TMU</span>
+        <span data-i18n="ticker2">解剖學筆記</span>
+        <span data-i18n="ticker3">志工服務</span>
+        <span data-i18n="ticker4">羽球社</span>
+        <span data-i18n="ticker5">醫療人文</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">從第一堂大體導論開始，練習成為值得信任的人。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-panel bio-panel" data-animate>
+          <p data-i18n="aboutBody">劉濰榛是台北醫學大學醫學系一年級生。她相信醫學不只是一串考試與名詞，而是一種把精準知識、清楚溝通與溫柔觀察放在一起的能力。目前正在建立自己的學習節奏：早上背單字，下午泡圖書館，晚上把課堂重點做成視覺筆記。</p>
+        </article>
+        <article class="metric-card" data-animate>
+          <strong>18</strong>
+          <span data-i18n="metricProjects">整理完成的共筆章節</span>
+        </article>
+        <article class="metric-card" data-animate>
+          <strong>64</strong>
+          <span data-i18n="metricTalks">志工服務時數</span>
+        </article>
+        <article class="metric-card" data-animate>
+          <strong>9.5</strong>
+          <span data-i18n="metricJoy">咖啡因續航指數</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section milestones" id="milestones">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="milestoneEyebrow">事蹟</p>
+        <h2 data-i18n="milestoneTitle">一些屬於醫學生第一年的發光小事。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item" data-animate>
+          <time>2026</time>
+          <h3 data-i18n="m1Title">錄取台北醫學大學醫學系</h3>
+          <p data-i18n="m1Body">帶著對生命科學與臨床照護的興趣進入醫學院，正式展開六年長跑的第一圈。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <time>2026</time>
+          <h3 data-i18n="m2Title">加入校園健康服務志工隊</h3>
+          <p data-i18n="m2Body">協助社區衛教、血壓量測與活動引導，練習把專業知識說得清楚又親切。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <time>2025</time>
+          <h3 data-i18n="m3Title">完成高中生物探究專題</h3>
+          <p data-i18n="m3Body">以睡眠週期與學習效率為題進行小型調查，第一次感受到資料背後的人。</p>
+        </article>
+        <article class="timeline-item" data-animate>
+          <time>2025</time>
+          <h3 data-i18n="m4Title">擔任畢業典禮學生代表</h3>
+          <p data-i18n="m4Body">用一篇三分鐘短講，感謝老師、同學與那段每天追著鐘聲跑的日子。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="projectEyebrow">學習探索</p>
+        <h2 data-i18n="projectTitle">把知識整理成能再次打開的路徑。</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-animate>
+          <div class="visual visual-one" aria-hidden="true"></div>
+          <p>01</p>
+          <h3 data-i18n="p1Title">Anatomy Map</h3>
+          <span data-i18n="p1Body">用圖像化方式整理骨骼、肌肉與神經路徑，讓記憶更有方向感。</span>
+        </article>
+        <article class="project-card" data-animate>
+          <div class="visual visual-two" aria-hidden="true"></div>
+          <p>02</p>
+          <h3 data-i18n="p2Title">Clinic Diary</h3>
+          <span data-i18n="p2Body">記錄志工服務中的觀察，練習從人的角度理解醫療場域。</span>
+        </article>
+        <article class="project-card" data-animate>
+          <div class="visual visual-three" aria-hidden="true"></div>
+          <p>03</p>
+          <h3 data-i18n="p3Title">Study Pulse</h3>
+          <span data-i18n="p3Body">追蹤讀書節奏、睡眠與運動，調整更穩定的醫學生生活。</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills">
+      <div class="section-heading" data-animate>
+        <p class="eyebrow" data-i18n="skillEyebrow">能力雷達</p>
+        <h2 data-i18n="skillTitle">在知識、體力與同理心之間找到平衡。</h2>
+      </div>
+      <div class="skill-board" data-animate>
+        <div class="skill-row"><span data-i18n="skill1">生物學</span><meter min="0" max="100" value="88"></meter></div>
+        <div class="skill-row"><span data-i18n="skill2">英文閱讀</span><meter min="0" max="100" value="84"></meter></div>
+        <div class="skill-row"><span data-i18n="skill3">視覺筆記</span><meter min="0" max="100" value="92"></meter></div>
+        <div class="skill-row"><span data-i18n="skill4">團隊合作</span><meter min="0" max="100" value="90"></meter></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card" data-animate>
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">想一起讀書、做專題，或交換醫學生存技巧嗎？</h2>
+        <p data-i18n="contactBody">歡迎寄信、追蹤社群，或約在北醫附近喝一杯課後咖啡。</p>
+        <div class="contact-links">
+          <a href="mailto:weizhen.liu@example.com">weizhen.liu@example.com</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
